@@ -1,5 +1,10 @@
 # HopBench
 
+> **Moved to [FHSS-Link/hopbench](https://github.com/Kavin-Re/FHSS-Link/tree/main/hopbench) and archived on
+> 2026-11-23.** HopBench's result restates the LFSR finding of FHSS-Link, the project it grew out of, so the
+> two now live together. The code was copied unchanged from commit `4859f08` of this repository. This
+> repository is read-only; use the FHSS-Link copy for anything new.
+
 **A benchmark that grades frequency-hop schedules against a fixed suite of simulated attackers, and a browser game that lets you feel why a 16-bit LFSR is not a secret.**
 
 [![CI](https://github.com/Kavin-Re/HopBench/actions/workflows/ci.yml/badge.svg)](https://github.com/Kavin-Re/HopBench/actions/workflows/ci.yml)
@@ -244,5 +249,4 @@ SipHash-keyed hop schedule in a packet protocol.
 
 ## License
 
-No license file has been added yet, so default copyright applies. Until one is added, please ask
-before reusing the code.
+Copyright 2026 Kavin K K. Licensed under the [Apache License, Version 2.0](LICENSE); see also [NOTICE](NOTICE).
